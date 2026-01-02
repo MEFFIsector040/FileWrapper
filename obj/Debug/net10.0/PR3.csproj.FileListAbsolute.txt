@@ -1,0 +1,14 @@
+C:\Users\meffistoped\source\repos\PR3\bin\Debug\net10.0\PR3.exe
+C:\Users\meffistoped\source\repos\PR3\bin\Debug\net10.0\PR3.deps.json
+C:\Users\meffistoped\source\repos\PR3\bin\Debug\net10.0\PR3.runtimeconfig.json
+C:\Users\meffistoped\source\repos\PR3\bin\Debug\net10.0\PR3.dll
+C:\Users\meffistoped\source\repos\PR3\bin\Debug\net10.0\PR3.pdb
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.AssemblyInfoInputs.cache
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.AssemblyInfo.cs
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.csproj.CoreCompileInputs.cache
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.dll
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\refint\PR3.dll
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.pdb
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.genruntimeconfig.cache
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\ref\PR3.dll
