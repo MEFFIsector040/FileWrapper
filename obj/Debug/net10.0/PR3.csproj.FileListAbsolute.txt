@@ -12,3 +12,4 @@ C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\refint\PR3.dll
 C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.pdb
 C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.genruntimeconfig.cache
 C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\ref\PR3.dll
+C:\Users\meffistoped\source\repos\PR3\obj\Debug\net10.0\PR3.sourcelink.json

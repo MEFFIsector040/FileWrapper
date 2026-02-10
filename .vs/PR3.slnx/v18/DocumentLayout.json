@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{D7B381BD-DE7A-5B84-2F55-B4D5F0484FBA}|PR3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D7B381BD-DE7A-5B84-2F55-B4D5F0484FBA}|PR3.csproj|c:\\users\\meffistoped\\source\\repos\\pr3\\file.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D7B381BD-DE7A-5B84-2F55-B4D5F0484FBA}|PR3.csproj|solutionrelative:file.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D7B381BD-DE7A-5B84-2F55-B4D5F0484FBA}|PR3.csproj|c:\\users\\meffistoped\\source\\repos\\pr3\\filewrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D7B381BD-DE7A-5B84-2F55-B4D5F0484FBA}|PR3.csproj|solutionrelative:filewrapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -28,7 +32,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\meffistoped\\source\\repos\\PR3\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAQBAAAAAAAAAAAswHoAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAKgBAAAAAAAAAAAAALIBAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T12:06:24.115Z",
               "IsPinned": true,
@@ -37,15 +41,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "file.txt",
+              "DocumentMoniker": "C:\\Users\\meffistoped\\source\\repos\\PR3\\file.txt",
+              "RelativeDocumentMoniker": "file.txt",
+              "ToolTip": "C:\\Users\\meffistoped\\source\\repos\\PR3\\file.txt",
+              "RelativeToolTip": "file.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-06T08:39:17.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "FileWrapper.cs",
               "DocumentMoniker": "C:\\Users\\meffistoped\\source\\repos\\PR3\\FileWrapper.cs",
               "RelativeDocumentMoniker": "FileWrapper.cs",
               "ToolTip": "C:\\Users\\meffistoped\\source\\repos\\PR3\\FileWrapper.cs",
               "RelativeToolTip": "FileWrapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAG4AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T12:31:58.769Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T12:31:58.769Z"
             }
           ]
         }
